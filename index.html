@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Neuroglia Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Neuroglia Explorer</h1>
+    <p>Explore glial cell types, features, analogies, and build your own model!</p>
+    <button id="toggleDarkMode">Toggle Dark Mode</button>
+  </header>
+
+  <main>
+    <!-- Glial Cell Types -->
+    <section class="cell-types">
+      <h2>1. Glial Cell Types</h2>
+      <img src="images/img_glial_cell_types.png" alt="Glial Cell Types Diagram">
+    </section>
+
+    <!-- Structure & Function -->
+    <section class="cell-details">
+      <h2>2. Structure & Function</h2>
+      <p>A detailed look at Microglia, Astrocytes, Oligodendrocytes, and Schwann cells.</p>
+      <img src="images/img_microglia_structure_function.png" alt="Detailed Glial Cell Table">
+    </section>
+
+    <!-- Cell Body Examples -->
+    <section class="cell-body">
+      <h2>3. Cell Body Examples</h2>
+      <p>Notice the different shapes of the cell bodies (soma).</p>
+      <img src="images/img_cell_body_examples.png" alt="Cell Body Examples">
+    </section>
+
+    <!-- Microglia Model -->
+    <section class="comparison-chart">
+      <h2>4. Microglia Model</h2>
+      <img id="microglia-img" src="images/img_glial_cell_comparison_chart.png" alt="Microglia Pipe Cleaner Model">
+      <button onclick="showMicrogliaInfo()">Learn about Microglia</button>
+      <div id="microglia-audio-controls" class="audio-controls" style="display:none;">
+        <button onclick="playAudio('microglia')">▶ Play</button>
+        <button onclick="stopAudio('microglia')">⏹ Stop</button>
+      </div>
+    </section>
+
+    <!-- Analogies in Nature -->
+    <section class="analogy">
+      <h2>5. Analogies in Nature</h2>
+      <h3>The Astrocyte Cactus</h3>
+      <img src="images/img_astrocyte_analogy_cactus.png" alt="Astrocyte Cactus Analogy">
+      <button onclick="showAstrocyteInfo()">Explore Cactus Analogy</button>
+      <div id="astrocyte-audio-controls" class="audio-controls" style="display:none;">
+        <button onclick="playAudio('astrocyte')">▶ Play</button>
+        <button onclick="stopAudio('astrocyte')">⏹ Stop</button>
+      </div>
+      <h3>Roots & Flowers</h3>
+      <p>How do things like roots or flowers connect and support life the way glia support the brain?</p>
+      <img src="images/Screenshot 2025-12-02 181402.png" alt="Nature Comparison: Cactus and Flower">
+    </section>
+
+    <!-- Build Your Own Glia -->
+    <section class="activity">
+      <h2>6. Build Your Own Glia</h2>
+      <h3>Step 1: Observe & Imagine</h3>
+      <img src="images/Screenshot 2025-12-02 181421.png" alt="Observe and Imagine Sketches">
+      <h3>Inspiration: Found Objects</h3>
+      <img src="images/Screenshot 2025-12-02 181411.png" alt="Sand Dollar Inspiration">
+      <h3>Step 2: Gather Materials</h3>
+      <img src="images/Screenshot 2025-12-02 181428.png" alt="Gathering Materials">
+      <h3>Step 3: Build the Cell Body</h3>
+      <img src="images/Screenshot 2025-12-02 181435.png" alt="Building Cell Body">
+      <h3>Final Result: Oligodendrocyte</h3>
+      <img src="images/Screenshot 2025-12-02 181441.png" alt="Final Oligodendrocyte Model">
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section">
+      <h2>Video Reference</h2>
+      <iframe width="100%" height="360" src="https://www.youtube.com/embed/PBlZhXi3o0U" frameborder="0" allowfullscreen></iframe>
+    </section>
+
+    <!-- BONUS: AI Tips / Fun Facts -->
+    <section class="bonus-tips">
+      <h2>💡 Bonus Tips & Fun Facts</h2>
+      <div id="tip-container">
+        <p id="tip-text"></p>
+        <div class="tip-buttons">
+          <button onclick="nextTip()">Next Tip</button>
+          <button onclick="playAudio('tip')">▶ Play Tip</button>
+          <button onclick="stopAudio('tip')">⏹ Stop</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popup Modal -->
+    <div id="popup-modal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closePopup()">&times;</span>
+        <h2 id="popup-title"></h2>
+        <p id="popup-desc"></p>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>Images: Educational diagrams and photos for neuroscience | Project by joudmustafa</p>
+  </footer>
+
+ <!-- Load tips first, then main functionality -->
+<script src="script.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>
